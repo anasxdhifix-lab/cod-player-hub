@@ -54,9 +54,9 @@
 
             <div class="hero-buttons" id="download">
                 <a
-                    href="https://github.com"
-                    target="_blank"
-                    rel="noreferrer"
+                    id="direct-download-btn"
+                    href="#"
+                    download="COD-Player-Hub-Setup-1.0.0.exe"
                     class="btn-download-primary"
                 >
                     <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor">
@@ -221,6 +221,26 @@
     </footer>
 
     <script>
+        // بناء رابط التحميل المباشر لأحدث ملف .exe من GitHub Releases تلقائياً
+        const repoOwner = 'anasxdhifix-lab';
+        const repoName = 'cod-player-hub';
+        const exeFileName = 'COD.Player.Hub.Setup.1.0.0.exe';
+        const directExeUrl = [
+            'https://github.com',
+            repoOwner,
+            repoName,
+            'releases',
+            'latest',
+            'download',
+            exeFileName
+        ].join('/');
+
+        const dlBtn = document.getElementById('direct-download-btn');
+        if (dlBtn) {
+            dlBtn.href = directExeUrl;
+        }
+
+        // جزيئات الجمر المتطايرة في الخلفية
         const canvas = document.getElementById('embers-canvas');
         const ctx = canvas.getContext('2d');
         let w = (canvas.width = window.innerWidth);
