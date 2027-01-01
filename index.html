@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
+  <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>COD Player Hub — Official Black Ops III Competitive Client</title>
@@ -9,270 +9,263 @@
     <link rel="preconnect" href="https://gstatic.com" crossorigin />
     <link href="https://googleapis.com" rel="stylesheet" />
     <link rel="stylesheet" href="./style.css" />
-</head>
-<body>
+  </head>
+  <body>
     <canvas id="embers-canvas"></canvas>
 
     <!-- NAVBAR -->
     <header class="navbar">
-        <a href="#top" class="brand">
-            <img src="./logo.png" alt="COD Player Hub" />
-        </a>
-
-        <nav class="nav-links">
-            <a href="#features">FEATURES</a>
-            <a href="#factions">FACTIONS</a>
-            <a href="#specs">GAME & SPECS</a>
-            <a href="#install">HOW TO INSTALL</a>
-        </nav>
-
-        <a href="#download" class="nav-cta">DOWNLOAD CLIENT ↘</a>
+      <a href="#top" class="brand">
+        <img src="./logo.png" alt="COD Player Hub" />
+      </a>
+      <nav class="nav-links">
+        <a href="#features">FEATURES</a>
+        <a href="#factions">FACTIONS</a>
+        <a href="#specs">GAME & SPECS</a>
+        <a href="#install">HOW TO INSTALL</a>
+      </nav>
+      <a href="#download" class="nav-cta">DOWNLOAD CLIENT ↘</a>
     </header>
 
     <!-- HERO SECTION -->
     <section class="hero" id="top">
-        <img src="./hero.png" alt="Call of Duty Black Ops III" class="hero-bg" />
-        <div class="hero-overlay"></div>
-        <div class="hero-grid"></div>
+      <img src="./hero.png" alt="Call of Duty Black Ops III" class="hero-bg" />
+      <div class="hero-overlay"></div>
+      <div class="hero-grid"></div>
 
-        <div class="hero-inner">
-            <div class="status-pill">
-                <span class="pulse-dot"></span>
-                SEASON 01 LIVE // OFFICIAL WINDOWS DESKTOP CLIENT v1.0.2
-            </div>
-
-            <h1>
-                DOMINATE THE ARENA.
-                <br />
-                <span>BUILD YOUR LEGACY.</span>
-            </h1>
-
-            <p>
-                The all-in-one competitive desktop launcher for Call of Duty: Black Ops III.
-                AI scoreboard telemetry, global ranked divisions, 1v1 duels, and faction warfare.
-            </p>
-
-            <div class="hero-buttons" id="download">
-                <a
-                    id="direct-download-btn"
-                    href="#"
-                    download="COD-Player-Hub-Setup-1.0.2.exe"
-                    class="btn-download-primary"
-                >
-                    <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor">
-                        <path d="M0 3.449L9.75 2.1v9.451H0m10.949-9.602L24 0v11.4H10.949M0 12.6h9.75v9.451L0 20.699M10.949 12.6H24V24l-12.9-1.801" />
-                    </svg>
-                    <div>
-                        <strong>DOWNLOAD FOR WINDOWS</strong>
-                        <small>COD Player Hub Setup 1.0.2.exe • Windows 10/11 (64-bit)</small>
-                    </div>
-                </a>
-
-                <a href="https://discord.gg" target="_blank" rel="noreferrer" class="btn-discord-secondary">
-                    JOIN DISCORD SERVER ↗
-                </a>
-            </div>
-
-            <div class="hero-meta-strip">
-                <span>✓ FREE TO PLAY</span>
-                <i>•</i>
-                <span>✓ AUTO-UPDATE ENABLED</span>
-                <i>•</i>
-                <span>✓ DIRECT BOIII LAUNCHER</span>
-            </div>
+      <div class="hero-inner">
+        <div class="status-pill">
+          <span class="pulse-dot"></span> SEASON 01 LIVE // OFFICIAL WINDOWS DESKTOP CLIENT v1.0.2
         </div>
+        <h1>
+          DOMINATE THE ARENA. <br />
+          <span>BUILD YOUR LEGACY.</span>
+        </h1>
+        <p>
+          The all-in-one competitive desktop launcher for Call of Duty: Black Ops III.
+          AI scoreboard telemetry, global ranked divisions, 1v1 duels, and faction warfare.
+        </p>
+
+        <div class="hero-buttons" id="download">
+          <a
+            id="direct-download-btn"
+            href="#"
+            download="COD-Player-Hub-Setup-1.0.2.exe"
+            class="btn-download-primary"
+          >
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M0 3.449L9.75 2.1v9.451H0m10.949-9.602L24 0v11.4H10.949M0 12.6h9.75v9.451L0 20.699M10.949 12.6H24V24l-12.9-1.801" />
+            </svg>
+            <div>
+              <strong>DOWNLOAD FOR WINDOWS</strong>
+              <small>COD Player Hub Setup 1.0.2.exe • Windows 10/11 (64-bit)</small>
+            </div>
+          </a>
+
+          <a href="https://discord.gg" target="_blank" rel="noreferrer" class="btn-discord-secondary">
+            JOIN DISCORD SERVER ↗
+          </a>
+        </div>
+
+        <div class="hero-meta-strip">
+          <span>✓ FREE TO PLAY</span>
+          <i>•</i>
+          <span>✓ AUTO-UPDATE ENABLED</span>
+          <i>•</i>
+          <span>✓ DIRECT BOIII LAUNCHER</span>
+        </div>
+      </div>
     </section>
 
     <!-- FEATURES SECTION -->
     <section class="section" id="features">
-        <div class="section-head">
-            <span>01 // TACTICAL ARSENAL</span>
-            <h2>ENGINEERED FOR <span>COMPETITORS</span></h2>
+      <div class="section-head">
+        <span>01 // TACTICAL ARSENAL</span>
+        <h2>ENGINEERED FOR <span>COMPETITORS</span></h2>
+      </div>
+
+      <div class="features-grid">
+        <div class="feature-card">
+          <span class="f-num">01</span>
+          <h3>AI SCOREBOARD VISION</h3>
+          <p>Upload your end-of-match Black Ops III scoreboard screenshot and let our AI Vision engine extract your Kills, Deaths, Assists, and Score automatically.</p>
         </div>
-
-        <div class="features-grid">
-            <div class="feature-card">
-                <span class="f-num">01</span>
-                <h3>AI SCOREBOARD VISION</h3>
-                <p>Upload your end-of-match Black Ops III scoreboard screenshot and let our AI Vision engine extract your Kills, Deaths, Assists, and Score automatically.</p>
-            </div>
-
-            <div class="feature-card highlight">
-                <span class="f-num">02</span>
-                <h3>7 RANKED DIVISIONS</h3>
-                <p>Grind your way from Bronze (0 PTS) all the way up to Iridescent (160,000+ PTS) on the live Global Leaderboard.</p>
-            </div>
-
-            <div class="feature-card">
-                <span class="f-num">03</span>
-                <h3>1V1 DUEL ARENA</h3>
-                <p>Open custom 1v1 rooms with weapon rules like Sniper Only (Locus/SVG) and reveal host lobby IPs once locked.</p>
-            </div>
-
-            <div class="feature-card">
-                <span class="f-num">04</span>
-                <h3>WEEKLY TOURNAMENTS</h3>
-                <p>Gold+ commanders can host official tournaments with live countdowns, slot tracking, and prize pools.</p>
-            </div>
-
-            <div class="feature-card">
-                <span class="f-num">05</span>
-                <h3>DIRECT GAME LAUNCHER</h3>
-                <p>Link your Black Ops III / BOIII executable once in Settings and launch directly into battle from the top bar.</p>
-            </div>
-
-            <div class="feature-card">
-                <span class="f-num">06</span>
-                <h3>LIVE SQUAD COMMS</h3>
-                <p>Coordinate matches, find teammates, and challenge rivals in real time using the built-in tactical chat drawer.</p>
-            </div>
+        <div class="feature-card highlight">
+          <span class="f-num">02</span>
+          <h3>7 RANKED DIVISIONS</h3>
+          <p>Grind your way from Bronze (0 PTS) all the way up to Iridescent (160,000+ PTS) on the live Global Leaderboard.</p>
         </div>
+        <div class="feature-card">
+          <span class="f-num">03</span>
+          <h3>1V1 DUEL ARENA</h3>
+          <p>Open custom 1v1 rooms with weapon rules like Sniper Only (Locus/SVG) and reveal host lobby IPs once locked.</p>
+        </div>
+        <div class="feature-card">
+          <span class="f-num">04</span>
+          <h3>WEEKLY TOURNAMENTS</h3>
+          <p>Gold+ commanders can host official tournaments with live countdowns, slot tracking, and prize pools.</p>
+        </div>
+        <div class="feature-card">
+          <span class="f-num">05</span>
+          <h3>DIRECT GAME LAUNCHER</h3>
+          <p>Link your Black Ops III / BOIII executable once in Settings and launch directly into battle from the top bar.</p>
+        </div>
+        <div class="feature-card">
+          <span class="f-num">06</span>
+          <h3>LIVE SQUAD COMMS</h3>
+          <p>Coordinate matches, find teammates, and challenge rivals in real time using the built-in tactical chat drawer.</p>
+        </div>
+      </div>
     </section>
 
     <!-- FACTIONS SECTION -->
     <section class="section" id="factions">
-        <div class="section-head">
-            <span>02 // OFFICIAL FACTIONS</span>
-            <h2>CHOOSE YOUR <span>ALLEGIANCE</span></h2>
+      <div class="section-head">
+        <span>02 // OFFICIAL FACTIONS</span>
+        <h2>CHOOSE YOUR <span>ALLEGIANCE</span></h2>
+      </div>
+
+      <div class="factions-grid">
+        <div class="faction-box doom">
+          <img src="./doom.png" alt="The Doom Squad" />
+          <div>
+            <span class="f-tag">FACTION 01 // [DOOM]</span>
+            <h3>THE DOOM SQUAD</h3>
+            <p>Relentless aggression. Zero mercy. Verify your Discord role inside the client to enlist under the Crimson Vanguard.</p>
+          </div>
         </div>
 
-        <div class="factions-grid">
-            <div class="faction-box doom">
-                <img src="./doom.png" alt="The Doom Squad" />
-                <div>
-                    <span class="f-tag">FACTION 01 // [DOOM]</span>
-                    <h3>THE DOOM SQUAD</h3>
-                    <p>Relentless aggression. Zero mercy. Verify your Discord role inside the client to enlist under the Crimson Vanguard.</p>
-                </div>
-            </div>
-
-            <div class="faction-box horror">
-                <img src="./horror.png" alt="Horror Team" />
-                <div>
-                    <span class="f-tag">FACTION 02 // [HORR]</span>
-                    <h3>HORROR TEAM</h3>
-                    <p>Strike from the shadows. Dominate the lobby. Claim your Discord faction role and fight for seasonal supremacy.</p>
-                </div>
-            </div>
+        <div class="faction-box horror">
+          <img src="./horror.png" alt="Horror Team" />
+          <div>
+            <span class="f-tag">FACTION 02 // [HORR]</span>
+            <h3>HORROR TEAM</h3>
+            <p>Strike from the shadows. Dominate the lobby. Claim your Discord faction role and fight for seasonal supremacy.</p>
+          </div>
         </div>
+      </div>
     </section>
 
     <!-- GAME INFO & SYSTEM SPECS -->
     <section class="section" id="specs">
-        <div class="section-head">
-            <span>03 // DEPLOYMENT BRIEFING</span>
-            <h2>GAME INFO & <span>SYSTEM REQUIREMENTS</span></h2>
-        </div>
+      <div class="section-head">
+        <span>03 // DEPLOYMENT BRIEFING</span>
+        <h2>GAME INFO & <span>SYSTEM REQUIREMENTS</span></h2>
+      </div>
 
-        <div class="specs-grid">
-            <div class="spec-panel">
-                <h3>SUPPORTED GAME TITLE</h3>
-                <ul>
-                    <li><span>TITLE:</span> <b>Call of Duty: Black Ops III (PC / BOIII Client)</b></li>
-                    <li><span>SUPPORTED MODES:</span> <b>Multiplayer TDM, S&D, Domination, 1v1 Custom</b></li>
-                    <li><span>FAIR PLAY:</span> <b>Commander Moderation + AI Screenshot Verification</b></li>
-                    <li><span>ACCOUNT SYNC:</span> <b>Google Sign-In + Discord Role Verification</b></li>
-                </ul>
-            </div>
-
-            <div class="spec-panel">
-                <h3>CLIENT REQUIREMENTS</h3>
-                <ul>
-                    <li><span>OS:</span> <b>Windows 10 / Windows 11 (64-bit)</b></li>
-                    <li><span>STORAGE:</span> <b>250 MB Free Disk Space</b></li>
-                    <li><span>NETWORK:</span> <b>Broadband Internet Connection</b></li>
-                    <li><span>PREREQUISITE:</span> <b>Installed Copy of Black Ops III / BOIII</b></li>
-                </ul>
-            </div>
+      <div class="specs-grid">
+        <div class="spec-panel">
+          <h3>SUPPORTED GAME TITLE</h3>
+          <ul>
+            <li><span>TITLE:</span> <b>Call of Duty: Black Ops III (PC / BOIII Client)</b></li>
+            <li><span>SUPPORTED MODES:</span> <b>Multiplayer TDM, S&D, Domination, 1v1 Custom</b></li>
+            <li><span>FAIR PLAY:</span> <b>Commander Moderation + AI Screenshot Verification</b></li>
+            <li><span>ACCOUNT SYNC:</span> <b>Google Sign-In + Discord Role Verification</b></li>
+          </ul>
         </div>
+        <div class="spec-panel">
+          <h3>CLIENT REQUIREMENTS</h3>
+          <ul>
+            <li><span>OS:</span> <b>Windows 10 / Windows 11 (64-bit)</b></li>
+            <li><span>STORAGE:</span> <b>250 MB Free Disk Space</b></li>
+            <li><span>NETWORK:</span> <b>Broadband Internet Connection</b></li>
+            <li><span>PREREQUISITE:</span> <b>Installed Copy of Black Ops III / BOIII</b></li>
+          </ul>
+        </div>
+      </div>
     </section>
 
     <!-- HOW TO INSTALL -->
     <section class="section" id="install">
-        <div class="section-head">
-            <span>04 // QUICK START</span>
-            <h2>DEPLOY IN <span>3 STEPS</span></h2>
-        </div>
+      <div class="section-head">
+        <span>04 // QUICK START</span>
+        <h2>DEPLOY IN <span>3 STEPS</span></h2>
+      </div>
 
-        <div class="steps-grid">
-            <div class="step-card">
-                <b>STEP 01</b>
-                <h4>DOWNLOAD & INSTALL</h4>
-                <p>Download <code>COD Player Hub Setup 1.0.2.exe</code>. If Windows SmartScreen appears, click <b>More info → Run anyway</b> to install.</p>
-            </div>
-            <div class="step-card">
-                <b>STEP 02</b>
-                <h4>CREATE OPERATOR ID</h4>
-                <p>Sign in with Google and register your Display Name, @Username, and 20-digit BOIII ID.</p>
-            </div>
-            <div class="step-card">
-                <b>STEP 03</b>
-                <h4>VERIFY CLAN & COMPETE</h4>
-                <p>Join our Discord server, verify your Doom Squad or Horror Team role, and climb the ranks.</p>
-            </div>
+      <div class="steps-grid">
+        <div class="step-card">
+          <b>STEP 01</b>
+          <h4>DOWNLOAD & INSTALL</h4>
+          <p>Download <code>COD Player Hub Setup 1.0.2.exe</code>. If Windows SmartScreen appears, click <b>More info → Run anyway</b> to install.</p>
         </div>
+        <div class="step-card">
+          <b>STEP 02</b>
+          <h4>CREATE OPERATOR ID</h4>
+          <p>Sign in with Google and register your Display Name, @Username, and 20-digit BOIII ID.</p>
+        </div>
+        <div class="step-card">
+          <b>STEP 03</b>
+          <h4>VERIFY CLAN & COMPETE</h4>
+          <p>Join our Discord server, verify your Doom Squad or Horror Team role, and climb the ranks.</p>
+        </div>
+      </div>
     </section>
 
     <!-- FOOTER -->
     <footer class="footer">
-        <img src="./logo.png" alt="COD Player Hub" />
-        <p>BUILT FOR PLAYERS. DRIVEN BY PERFORMANCE. • NOT AFFILIATED WITH ACTIVISION.</p>
-        <span>© 2026 COD PLAYER HUB</span>
+      <img src="./logo.png" alt="COD Player Hub" />
+      <p>BUILT FOR PLAYERS. DRIVEN BY PERFORMANCE. • NOT AFFILIATED WITH ACTIVISION.</p>
+      <span>© 2026 COD PLAYER HUB</span>
     </footer>
 
     <script>
-        // بناء رابط التحميل المباشر لأحدث ملف .exe من GitHub Releases تلقائياً
-        const repoOwner = 'anasxdhifix-lab';
-        const repoName = 'cod-player-hub';
-        const exeFileName = 'COD.Player.Hub.Setup.1.0.2.exe';
-        const directExeUrl = [
-            'https://github.com',
-            repoOwner,
-            repoName,
-            'releases',
-            'latest',
-            'download',
-            exeFileName
-        ].join('/');
+      // بناء رابط التحميل المباشر لأحدث ملف .exe من GitHub Releases تلقائياً
+      const repoOwner = 'anasxdhifix-lab';
+      const repoName = 'cod-player-hub';
+      const exeFileName = 'COD-Player-Hub-Setup-1.0.2.exe';
 
-        const dlBtn = document.getElementById('direct-download-btn');
-        if (dlBtn) {
-            dlBtn.href = directExeUrl;
+      const directExeUrl = [
+        'https://github.com',
+        repoOwner,
+        repoName,
+        'releases',
+        'latest',
+        'download',
+        exeFileName
+      ].join('/');
+
+      const dlBtn = document.getElementById('direct-download-btn');
+      if (dlBtn) {
+        dlBtn.href = directExeUrl;
+      }
+
+      // جزيئات الجمر المتطايرة في الخلفية
+      const canvas = document.getElementById('embers-canvas');
+      const ctx = canvas.getContext('2d');
+      let w = (canvas.width = window.innerWidth);
+      let h = (canvas.height = window.innerHeight);
+
+      window.addEventListener('resize', () => {
+        w = canvas.width = window.innerWidth;
+        h = canvas.height = window.innerHeight;
+      });
+
+      const particles = Array.from({ length: 45 }, () => ({
+        x: Math.random() * w,
+        y: Math.random() * h,
+        r: Math.random() * 2.2 + 0.8,
+        vx: (Math.random() - 0.5) * 0.4,
+        vy: -(Math.random() * 0.8 + 0.3),
+        alpha: Math.random() * 0.7 + 0.2
+      }));
+
+      function drawEmbers() {
+        ctx.clearRect(0, 0, w, h);
+        for (const p of particles) {
+          p.x += p.vx;
+          p.y += p.vy;
+          if (p.y < -10) {
+            p.y = h + 10;
+            p.x = Math.random() * w;
+          }
+          ctx.beginPath();
+          ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
+          ctx.fillStyle = `rgba(255, 107, 0, ${p.alpha})`;
+          ctx.fill();
         }
-
-        // جزيئات الجمر المتطايرة في الخلفية
-        const canvas = document.getElementById('embers-canvas');
-        const ctx = canvas.getContext('2d');
-        let w = (canvas.width = window.innerWidth);
-        let h = (canvas.height = window.innerHeight);
-        window.addEventListener('resize', () => {
-            w = canvas.width = window.innerWidth;
-            h = canvas.height = window.innerHeight;
-        });
-
-        const particles = Array.from({ length: 45 }, () => ({
-            x: Math.random() * w,
-            y: Math.random() * h,
-            r: Math.random() * 2.2 + 0.8,
-            vx: (Math.random() - 0.5) * 0.4,
-            vy: -(Math.random() * 0.8 + 0.3),
-            alpha: Math.random() * 0.7 + 0.2
-        }));
-
-        function drawEmbers() {
-            ctx.clearRect(0, 0, w, h);
-            for (const p of particles) {
-                p.x += p.vx;
-                p.y += p.vy;
-                if (p.y < -10) { p.y = h + 10; p.x = Math.random() * w; }
-                ctx.beginPath();
-                ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
-                ctx.fillStyle = `rgba(255, 107, 0, ${p.alpha})`;
-                ctx.fill();
-            }
-            requestAnimationFrame(drawEmbers);
-        }
-        drawEmbers();
+        requestAnimationFrame(drawEmbers);
+      }
+      drawEmbers();
     </script>
-</body>
+  </body>
 </html>
